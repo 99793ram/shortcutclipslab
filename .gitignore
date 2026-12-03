@@ -1,0 +1,15 @@
+node_modules/
+server/.venv/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+data/input/*
+!data/input/.gitkeep
+data/transcripts/*
+!data/transcripts/.gitkeep
+data/clips/*
+!data/clips/.gitkeep
+data/jobs/*
+!data/jobs/.gitkeep
